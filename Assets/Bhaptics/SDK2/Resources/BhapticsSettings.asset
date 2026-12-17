@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b3b9d9689fae93418e33472f9eccaa7, type: 3}
+  m_Name: BhapticsSettings
+  m_EditorClassIdentifier: Bhaptics.SDK2::Bhaptics.SDK2.BhapticsSettings
+  appName: Wheelchair
+  appId:
+  apiKey:
+  lastDeployVersion: 1
+  eventData:
+  - durationMillis: 1000
+    key: rough_surface
+    description: 
+    isAudio: 1
+    updateTime: 1796848031847
+    positions: []
+  - durationMillis: 140
+    key: collision
+    description: 
+    isAudio: 1
+    updateTime: 1796848105906
+    positions: []
+  - durationMillis: 340
+    key: product_scanned
+    description: 
+    isAudio: 1
+    updateTime: 1796848279078
+    positions: []
+  - durationMillis: 340
+    key: trash_disposed
+    description: 
+    isAudio: 1
+    updateTime: 1796848491932
+    positions: []
+  - durationMillis: 600
+    key: acceleration
+    description: 
+    isAudio: 1
+    updateTime: 1796848565280
+    positions: []
+  - durationMillis: 400
+    key: braking
+    description: 
+    isAudio: 1
+    updateTime: 1796848578176
+    positions: []
+  - durationMillis: 320
+    key: threshold
+    description: 
+    isAudio: 1
+    updateTime: 1796848589870
+    positions: []
+  defaultDeploy:

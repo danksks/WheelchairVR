@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b3b9d9689fae93418e33472f9eccaa7, type: 3}
+  m_Name: SampleSettings
+  m_EditorClassIdentifier: 
+  appName:
+  appId:
+  apiKey:
+  lastDeployVersion: -1
+  eventData:
+  - durationMillis: 200
+    key: pingrightfoot
+    description: Play ping haptic pattern on the right foot.
+    isAudio: 0
+    updateTime: 1661225691565
+    positions:
+    - Feet
+  - durationMillis: 200
+    key: pingleftarm
+    description: Play ping haptic pattern on the left arm.
+    isAudio: 0
+    updateTime: 1661225703728
+    positions:
+    - Arms
+  - durationMillis: 700
+    key: explosionrightfoot
+    description: Play explosion haptic pattern on the right foot.
+    isAudio: 0
+    updateTime: 1661225637206
+    positions:
+    - Feet
+  - durationMillis: 200
+    key: pingleftfoot
+    description: Play ping haptic pattern on the left foot.
+    isAudio: 0
+    updateTime: 1661225693573
+    positions:
+    - Feet
+  - durationMillis: 700
+    key: explosionleftarm
+    description: Play explosion haptic pattern on the left arm.
+    isAudio: 0
+    updateTime: 1661225671854
+    positions:
+    - Arms
+  - durationMillis: 700
+    key: explosionhead
+    description: Play explosion haptic pattern on the head.
+    isAudio: 0
+    updateTime: 1661225680870
+    positions:
+    - Face
+  - durationMillis: 200
+    key: pinglefthand
+    description: Play ping haptic pattern on the left hand.
+    isAudio: 0
+    updateTime: 1661225698830
+    positions:
+    - Hands
+  - durationMillis: 200
+    key: pingall
+    description: Play all ping- patterns.
+    isAudio: 0
+    updateTime: 1661225711510
+    positions:
+    - Vest
+    - Feet
+    - Face
+    - Arms
+    - Hands
+  - durationMillis: 700
+    key: explosionbody
+    description: Play explosion haptic pattern on the body.
+    isAudio: 0
+    updateTime: 1661225679026
+    positions:
+    - Vest
+  - durationMillis: 200
+    key: pingrighthand
+    description: Play ping haptic pattern on the right hand.
+    isAudio: 0
+    updateTime: 1661225696830
+    positions:
+    - Hands
+  - durationMillis: 700
+    key: explosionlefthand
+    description: Play explosion haptic pattern on the left hand.
+    isAudio: 0
+    updateTime: 1661225660544
+    positions:
+    - Hands
+  - durationMillis: 700
+    key: explosionleftfoot
+    description: Play explosion haptic pattern on the left foot.
+    isAudio: 0
+    updateTime: 1661225644474
+    positions:
+    - Feet
+  - durationMillis: 700
+    key: explosionrighthand
+    description: Play explosion haptic pattern on the right hand.
+    isAudio: 0
+    updateTime: 1661225652402
+    positions:
+    - Hands
+  - durationMillis: 200
+    key: pingbody
+    description: Play ping haptic pattern on the body.
+    isAudio: 0
+    updateTime: 1661225706658
+    positions:
+    - Vest
+  - durationMillis: 700
+    key: explosionrightarm
+    description: Play explosion haptic pattern on the right arm.
+    isAudio: 0
+    updateTime: 1661225664980
+    positions:
+    - Arms
+  - durationMillis: 200
+    key: pinghead
+    description: Play ping haptic pattern on the head.
+    isAudio: 0
+    updateTime: 1661225708188
+    positions:
+    - Face
+  - durationMillis: 700
+    key: explosionall
+    description: Play all explosion- patterns.
+    isAudio: 0
+    updateTime: 1661225682556
+    positions:
+    - Vest
+    - Arms
+    - Face
+    - Feet
+    - Hands
+  - durationMillis: 200
+    key: pingrightarm
+    description: Play ping haptic pattern on the right arm.
+    isAudio: 0
+    updateTime: 1661225701846
+    positions:
+    - Arms
+  defaultDeploy:

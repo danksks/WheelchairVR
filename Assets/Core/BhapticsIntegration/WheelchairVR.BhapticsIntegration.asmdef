@@ -1,0 +1,5 @@
+{
+    "name": "WheelchairVR.BhapticsIntegration",
+    "rootNamespace": "WheelchairVR",
+    "references": ["WheelchairVR.Gameplay", "Bhaptics.SDK2"]
+}

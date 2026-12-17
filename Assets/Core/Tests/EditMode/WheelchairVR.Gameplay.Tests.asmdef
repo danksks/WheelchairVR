@@ -1,0 +1,7 @@
+{
+    "name": "WheelchairVR.Gameplay.Tests",
+    "references": ["WheelchairVR.Gameplay"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

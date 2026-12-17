@@ -1,0 +1,5 @@
+{
+    "name": "WheelchairVR.Gameplay",
+    "rootNamespace": "WheelchairVR",
+    "references": ["Unity.InputSystem", "Unity.XR.Interaction.Toolkit", "Unity.XR.Management", "Unity.XR.OpenXR", "Unity.XR.CoreUtils", "Unity.TextMeshPro"]
+}
